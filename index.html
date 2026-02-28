@@ -5,9 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>verlandx | Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/your-font-awesome-kit.js" crossorigin="anonymous"></script>
 </head>
 <body>
+
+    <div id="loader">
+        <h1 class="loader-text">verlandx</h1>
+    </div>
 
     <nav>
         <div class="logo">verlandx portfolio</div>
@@ -21,29 +24,33 @@
 
     <main>
         <section class="hero">
-            <div class="banner-container">
-                <img src="assets/profileBanner.jpg" alt="Banner" class="banner">
-                <div class="profile-row">
-                    <div class="pfp-wrapper">
-                        <img src="assets/pfp.jpeg" alt="Profile" class="pfp">
+            <div class="ios-glass banner-card">
+                <div class="banner-wrapper">
+                    <img src="assets/profileBanner.jpg" alt="Banner" class="banner-img">
+                </div>
+                
+                <div class="profile-section">
+                    <div class="pfp-container">
+                        <img src="assets/pfp.jpeg" alt="verlandx" class="main-pfp">
                         <div class="status-dot"></div>
                     </div>
-                    <div class="hero-info">
-                        <h1 class="gradient-text">verlandx</h1>
-                        <p>Web Developer | Bot Developer</p>
-                    </div>
                     
-                    <div class="spotify-card">
-                        <div class="spotify-header">NOW PLAYING</div>
-                        <div class="spotify-content">
-                            <img src="assets/cardiB.jpg" alt="Album Art">
-                            <div class="song-details">
-                                <span class="song-name">Up</span>
-                                <span class="artist-name">Cardi B</span>
-                                <div class="progress-bar">
-                                    <div class="progress"></div>
+                    <div class="user-info">
+                        <h1 class="gradient-name">verlandx</h1>
+                        <p class="role">Web Developer | Bot Developer</p>
+                    </div>
+
+                    <div class="spotify-widget">
+                        <p class="status-label">NOW PLAYING</p>
+                        <div class="spotify-flex">
+                            <img src="assets/cardiB.jpg" alt="Album" class="album-art">
+                            <div class="song-info">
+                                <span class="song-title">Up</span>
+                                <span class="artist">Cardi B</span>
+                                <div class="ios-progress">
+                                    <div class="fill"></div>
                                 </div>
-                                <span class="time">0:00 / 1:38</span>
+                                <span class="timestamp">0:00 / 1:38</span>
                             </div>
                         </div>
                     </div>
@@ -51,37 +58,38 @@
             </div>
         </section>
 
-        <section class="reviews">
-            <h2>Client Reviews <span class="review-count">3</span></h2>
+        <section class="reviews-section">
+            <div class="section-header">
+                <h2>Client Reviews <span class="badge">3</span></h2>
+            </div>
+            
             <div class="review-grid">
-                <div class="review-card">
-                    <div class="card-header">
-                        <img src="assets/doggy.jpg" alt="mountsummit">
-                        <div>
-                            <span class="client-name">mountsummit</span>
-                            <div class="stars">★★★★★</div>
+                <div class="ios-glass review-card">
+                    <div class="card-top">
+                        <img src="assets/doggy.jpg" class="client-pfp">
+                        <div class="client-meta">
+                            <span class="name">mountsummit</span>
+                            <span class="stars">★★★★★</span>
                         </div>
                     </div>
                     <p class="feedback">"this was a amazing website he made for me and i also had him make me a bot, worth my money, 100%"</p>
-                    <div class="card-footer">VERIFIED CLIENT</div>
+                    <div class="card-bottom">VERIFIED CLIENT</div>
                 </div>
 
-                <div class="review-card">
-                    <div class="card-header">
-                        <img src="assets/ctd.jpg" alt="starxzoffc">
-                        <div>
-                            <span class="client-name">starxzoffc</span>
-                            <div class="stars">★★★★☆</div>
+                <div class="ios-glass review-card">
+                    <div class="card-top">
+                        <img src="assets/ctd.jpg" class="client-pfp">
+                        <div class="client-meta">
+                            <span class="name">starxzoffc</span>
+                            <span class="stars">★★★★☆</span>
                         </div>
                     </div>
-                    <p class="feedback">"i do wish the hosting prices were a lil cheaper but overall the bot he made for me worked so fast, i couldnt believe it. amazing product overall, its just the hosting prices that deducted from the stars."</p>
-                    <div class="card-footer">VERIFIED CLIENT</div>
+                    <p class="feedback">"i do wish the hosting prices were a lil cheaper but overall the bot he made for me worked so fast, i couldnt believe it."</p>
+                    <div class="card-bottom">VERIFIED CLIENT</div>
                 </div>
 
-                <div class="review-card empty">
-                    <div class="card-header">
-                        <span class="client-name">Become My Next Client</span>
-                    </div>
+                <div class="ios-glass review-card empty">
+                    <span class="name">Become My Next Client</span>
                     <p class="feedback">I have more clients, but they did not want to be listed on the website, for some reason..</p>
                 </div>
             </div>
@@ -89,9 +97,20 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 verlandx. All rights reserved.</p>
+        <p>© 2026 verlandx. All rights reserved.</p>
         <p>Made by <strong>verlandx</strong></p>
     </footer>
 
+    <script>
+        window.addEventListener('load', () => {
+            const loader = document.getElementById('loader');
+            setTimeout(() => {
+                loader.style.opacity = '0';
+                setTimeout(() => {
+                    loader.style.display = 'none';
+                }, 500);
+            }, 1500);
+        });
+    </script>
 </body>
 </html>
