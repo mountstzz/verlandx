@@ -18,6 +18,7 @@ body {
     overflow-x: hidden;
 }
 
+/* FEATURE 6: NOISE TEXTURE */
 .noise {
     position: fixed;
     top: 0; left: 0; width: 100%; height: 100%;
@@ -27,6 +28,7 @@ body {
     background-image: url('https://grainy-gradients.vercel.app/noise.svg');
 }
 
+/* FEATURE 1: MOUSE GLOW */
 .glow-follower {
     position: fixed;
     width: 400px;
@@ -36,7 +38,6 @@ body {
     pointer-events: none;
     transform: translate(-50%, -50%);
     z-index: 0;
-    transition: opacity 0.3s;
 }
 
 #loader {
@@ -53,6 +54,7 @@ body {
 
 @keyframes pulse { 0%, 100% { opacity: 0.5; transform: scale(0.95); } 50% { opacity: 1; transform: scale(1); } }
 
+/* FEATURE 4: REVEAL ANIMATIONS */
 .reveal { opacity: 0; transform: translateY(30px); transition: 0.8s cubic-bezier(0.2, 0.8, 0.2, 1); }
 .reveal.active { opacity: 1; transform: translateY(0); }
 
@@ -74,6 +76,8 @@ nav { display: flex; justify-content: space-between; padding: 40px 10%; align-it
 .profile-section { padding: 0 40px 40px; display: flex; align-items: flex-end; margin-top: -80px; gap: 30px; }
 .main-pfp { width: 150px; height: 150px; border-radius: 40px; border: 6px solid var(--bg); object-fit: cover; }
 
+/* FEATURE 5: DISCORD STATUS DOT */
+.pfp-container { position: relative; }
 .status-dot {
     position: absolute; bottom: 8px; right: -5px; width: 28px; height: 28px;
     border: 5px solid #0a0a0a; border-radius: 50%;
@@ -90,7 +94,11 @@ nav { display: flex; justify-content: space-between; padding: 40px 10%; align-it
     padding: 18px; border-radius: 22px; width: 260px; border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-.equalizer { display: flex; gap: 3px; height: 15px; align-items: flex-end; margin-top: 10px; }
+.spotify-flex { display: flex; gap: 15px; align-items: center; }
+.album-art { width: 60px; height: 60px; border-radius: 12px; }
+
+/* FEATURE 2: MUSIC EQUALIZER */
+.equalizer { display: flex; gap: 3px; height: 15px; align-items: flex-end; margin-top: 5px; }
 .bar { width: 3px; background: #fff; animation: bounce 0.5s ease-in-out infinite alternate; }
 .bar:nth-child(2) { animation-delay: 0.2s; height: 100%; }
 .bar:nth-child(3) { animation-delay: 0.4s; height: 60%; }
@@ -102,7 +110,8 @@ nav { display: flex; justify-content: space-between; padding: 40px 10%; align-it
 .review-card { padding: 30px; transition: 0.3s; }
 .review-card:hover { border-color: rgba(255,255,255,0.2); transform: scale(1.02); }
 
-.client-pfp { width: 48px; height: 48px; border-radius: 14px; }
-.stars { color: #FFD700; font-size: 0.75rem; }
+.client-pfp { width: 48px; height: 48px; border-radius: 14px; margin-bottom: 10px; }
+.stars { color: #FFD700; font-size: 0.75rem; display: block; margin-bottom: 10px; }
+.feedback { color: var(--text-dim); line-height: 1.5; font-size: 0.9rem; }
 
 footer { text-align: center; padding: 80px 20px; color: #333; font-size: 0.85rem; }

@@ -54,7 +54,6 @@
                                     <div class="bar"></div>
                                     <div class="bar"></div>
                                 </div>
-                                <span class="timestamp">0:00 / 1:38</span>
                             </div>
                         </div>
                     </div>
@@ -85,7 +84,7 @@
                         <img src="assets/ctd.jpg" class="client-pfp">
                         <div class="client-meta">
                             <span class="name">starxzoffc</span>
-                            <span class="stars">★★★★☆</span>
+                            <span class="stars">★★★★★</span>
                         </div>
                     </div>
                     <p class="feedback">"i do wish the hosting prices were a lil cheaper but overall the bot he made for me worked so fast."</p>
@@ -106,6 +105,7 @@
     </footer>
 
     <script>
+        // FEATURE 1: MOUSE GLOW
         const glow = document.getElementById('glow');
         document.addEventListener('mousemove', (e) => {
             glow.style.left = e.clientX + 'px';
@@ -120,6 +120,7 @@
             }, 1500);
         });
 
+        // FEATURE 4: SCROLL REVEAL
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
